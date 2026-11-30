@@ -4,7 +4,7 @@ Especificação funcional da plataforma: o que ela contém, suas regras de negó
 
 ## Visão geral
 
-Plataforma web educativa (TCC) para prevenção de golpes aplicados por aplicativos de mensagem (WhatsApp, Telegram etc.) contra pessoas idosas.
+**Navega Seguro** é uma plataforma web educativa (TCC) para prevenção de golpes aplicados por aplicativos de mensagem (WhatsApp, Telegram etc.) contra pessoas idosas. O nome aparece no cabeçalho (`src/pages/index.vue`) e no título da aba do navegador (`productName` do `package.json`).
 
 - Funciona em desktop, tablet e celular.
 - Todo o conteúdo e a interface são em português do Brasil.
@@ -47,9 +47,15 @@ Plataforma web educativa (TCC) para prevenção de golpes aplicados por aplicati
 
 ### Caí num golpe, e agora?
 
-- Orientações do que fazer depois de cair em um golpe, baseadas no fascículo "Golpes: Caiu? Veja o que Fazer" do CERT.br.
-- Segue as mesmas regras de linguagem e acessibilidade dos conteúdos, com tom especialmente acolhedor.
-- Inclui os contatos de ajuda (Disque 100, WhatsApp do Disque Direitos Humanos, 190 / delegacia).
+- Orientações do que fazer depois de cair em um golpe, baseadas no fascículo "Golpes: Caiu? Veja o que Fazer" do CERT.br e na cartilha do MDHC ([plano 08](planos/08-cai-num-golpe.md)).
+- Segue as mesmas regras de linguagem e acessibilidade dos conteúdos, com tom especialmente acolhedor ("Não é culpa sua").
+- Estrutura, com os textos em `src/data/cai-num-golpe.js`:
+  1. **Faça agora, nesta ordem**: 4 passos numerados (parar de responder, ligar para o banco, guardar as provas, fazer o boletim de ocorrência).
+  2. **O que você passou para o golpista?**: 4 cards, um para cada dado que os conteúdos ensinam a proteger (dinheiro/Pix, cartão, senha ou código, documento ou rosto).
+  3. **Nos próximos meses, fique de olho**: extrato, fatura, aposentadoria e Registrato.
+  4. **Onde pedir ajuda**: os contatos de sempre, mais Procon, Defensoria Pública e delegacia da pessoa idosa.
+- **Tudo visível**, sem sanfona: quem está nervoso não precisa descobrir onde tocar.
+- A caixa "Onde pedir ajuda" de cada conteúdo termina com um link para esta página.
 - Não tem simulado e não conta no progresso.
 
 ## Regras de negócio
@@ -117,4 +123,5 @@ Cada conteúdo segue esta estrutura:
 - Ministério dos Direitos Humanos e da Cidadania. _Cartilha de Apoio à Pessoa Idosa: enfrentamento à violência patrimonial e financeira_, 2024. https://www.gov.br/mdh/pt-br/assuntos/noticias/2024/outubro/saiba-como-prevenir-a-violencia-patrimonial-e-financeira-contra-pessoas-idosas/cartilha_violencia_patrimonial_pessoa_idosa_2024.pdf
 - CERT.br. _Fascículos da Cartilha de Segurança para Internet_, especialmente "Golpes: Não se Deixe Enganar", "Golpes: Evite Fraudes" e "Golpes: Caiu? Veja o que Fazer". https://cartilha.cert.br/fasciculos/
 - Secretaria de Comunicação Social (Secom). _Aposentados e pensionistas não precisam ir ao banco para fazer prova de vida_, 2025. https://www.gov.br/secom/pt-br/fatos/brasil-contra-fake/noticias/2025/03/aposentados-e-pensionistas-nao-precisam-ir-ao-banco-para-fazer-prova-de-vida
+- Banco Central do Brasil. _Registrato_. https://www.bcb.gov.br/meubc/registrato (conferido em 30/11/2026)
 - INSS. _É fake! Golpistas se passam pela Central 135 para enganar segurados sobre a Prova de Vida_. https://www.gov.br/inss/pt-br/assuntos/e-fake-golpistas-se-passam-pela-central-135-para-enganar-segurados-sobre-a-prova-de-vida

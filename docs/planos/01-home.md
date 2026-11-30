@@ -235,6 +235,6 @@ localStorage.setItem('progresso', '__q_objt|["banco-via-internet"]')
 
 ## 9. Questões em aberto
 
-- **Nome da plataforma** para o cabeçalho. "Proteja-se dos Golpes" é provisório.
+- ~~**Nome da plataforma** para o cabeçalho. "Proteja-se dos Golpes" é provisório.~~ **Definido em 30/11/2026: "Navega Seguro".**
 - **Texto da saudação** final.
 - **Ilustração** na saudação ou nos cards: até haver ilustrações com licença adequada, os cards usam ícones Material com a mancha colorida.
