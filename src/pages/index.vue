@@ -25,8 +25,8 @@ export default {
 
   data() {
     return {
-      // Nome provisório (questão em aberto em docs/planos/01-home.md)
-      nomePlataforma: 'Proteja-se dos Golpes'
+      // Nome definido em 30/11/2026 (também em package.json > productName)
+      nomePlataforma: 'Navega Seguro'
     }
   }
 }

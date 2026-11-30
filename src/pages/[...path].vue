@@ -1,6 +1,10 @@
-<!-- Página 404: qualquer rota que não existe. -->
+<!--
+  Página 404: qualquer rota que não existe.
+  Fica fora do layout principal, por isso usa o próprio <main>: o leitor de
+  tela encontra o conteúdo pela região principal.
+-->
 <template>
-  <div class="pagina-404 fullscreen column flex-center q-pa-md text-center">
+  <main class="pagina-404 fullscreen column flex-center q-pa-md text-center">
     <q-icon name="explore_off" size="96px" aria-hidden="true" />
 
     <h1 class="q-mt-md">Página não encontrada</h1>
@@ -19,7 +23,7 @@
       unelevated
       class="botao-principal"
     />
-  </div>
+  </main>
 </template>
 
 <script>

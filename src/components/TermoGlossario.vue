@@ -20,12 +20,13 @@
   </button>
   <span v-else>{{ texto }}</span>
 
-  <!-- O Quasar devolve o foco à palavra quando a janela fecha -->
-  <q-dialog v-if="termo" v-model="aberto">
+  <!-- O Quasar devolve o foco à palavra quando a janela fecha.
+       aria-labelledby: o leitor de tela anuncia o nome do termo ao abrir. -->
+  <q-dialog v-if="termo" v-model="aberto" :aria-labelledby="idTitulo">
     <q-card class="termo-glossario__janela">
       <q-card-section class="row items-center no-wrap q-gutter-x-md">
         <q-icon name="search" size="32px" aria-hidden="true" />
-        <h2 class="titulo-secao">{{ termo.termo }}</h2>
+        <h2 :id="idTitulo" class="titulo-secao">{{ termo.termo }}</h2>
       </q-card-section>
 
       <q-card-section class="q-pt-none">
@@ -71,7 +72,10 @@ export default {
   data() {
     return {
       // Controla a janela com a explicação
-      aberto: false
+      aberto: false,
+
+      // id único do título, que dá nome à janela (aria-labelledby)
+      idTitulo: `termo-${Math.random().toString(36).slice(2, 9)}`
     }
   },
 

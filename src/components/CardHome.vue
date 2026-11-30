@@ -30,6 +30,10 @@
 
     <span class="card-home__textos">
       <span class="card-home__titulo">{{ titulo }}</span>
+      <!-- Espaço entre título e descrição. Sem ele, o texto do link fica
+           "BancoGerente" e não bate com o aria-label (WCAG 2.5.3, rótulo
+           no nome). Não aparece na tela: o contêiner é flex. -->
+      {{ ' ' }}
       <span v-if="descricao" class="card-home__descricao">
         {{ descricao }}
       </span>

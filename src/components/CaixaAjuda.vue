@@ -3,6 +3,9 @@
   "Caí num golpe, e agora?" (regra em docs/plataforma.md).
 
   Os contatos são links: no celular, um toque já liga ou abre o WhatsApp.
+  Nos conteúdos, a caixa termina com um link para o passo a passo de
+  "Caí num golpe, e agora?". O slot recebe contatos extras (usado só
+  nessa página).
 -->
 <template>
   <CaixaDestaque titulo="Onde pedir ajuda" icone="support">
@@ -27,6 +30,28 @@
         </a>
       </li>
     </ul>
+
+    <slot />
+
+    <router-link
+      v-if="linkPassoAPasso"
+      to="/cai-num-golpe"
+      class="caixa-ajuda__contato caixa-ajuda__passo-a-passo"
+    >
+      <q-icon name="checklist" size="28px" aria-hidden="true" />
+      <span>
+        <strong>Caí num golpe, e agora?</strong>
+        <span class="caixa-ajuda__detalhe">
+          Veja o passo a passo do que fazer
+        </span>
+      </span>
+      <q-icon
+        name="chevron_right"
+        size="28px"
+        class="caixa-ajuda__seta"
+        aria-hidden="true"
+      />
+    </router-link>
   </CaixaDestaque>
 </template>
 
@@ -37,6 +62,15 @@ export default {
   name: 'CaixaAjuda',
 
   components: { CaixaDestaque },
+
+  props: {
+    // Mostra o link para "Caí num golpe, e agora?" (escondido na própria
+    // página, que já é o passo a passo)
+    linkPassoAPasso: {
+      type: Boolean,
+      default: true
+    }
+  },
 
   data() {
     return {
@@ -92,5 +126,18 @@ export default {
 .caixa-ajuda__detalhe {
   display: block;
   font-size: 1.05rem;
+}
+
+// Link interno: separado dos contatos e com borda, para não parecer
+// mais um telefone.
+.caixa-ajuda__passo-a-passo {
+  margin-top: 1rem;
+  border: 2px solid var(--cor-laranja-forte);
+}
+
+.caixa-ajuda__seta {
+  margin-left: auto;
+  flex-shrink: 0;
+  color: var(--cor-destaque-texto);
 }
 </style>

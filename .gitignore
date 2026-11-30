@@ -27,3 +27,4 @@ yarn-error.log*
 
 # Saída do MCP do Playwright
 .playwright-mcp/
+docs/

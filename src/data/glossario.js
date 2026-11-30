@@ -80,6 +80,41 @@ export const glossario = [
     termo: 'Boletim de ocorrência',
     explicacao:
       'Registro que você faz na polícia contando o que aconteceu. Pode ser feito na delegacia ou pela internet. Ajuda a provar o golpe para o banco.'
+  },
+
+  // Termos da página "Caí num golpe, e agora?" (docs/planos/08-cai-num-golpe.md)
+  {
+    id: 'print',
+    termo: 'Print',
+    explicacao:
+      'Foto da tela do celular, tirada pelo próprio aparelho. Serve para guardar a conversa como prova.'
+  },
+  {
+    // Fonte: CERT.br, fascículo "Golpes: Caiu? Veja o que Fazer"
+    id: 'med',
+    termo: 'MED',
+    explicacao:
+      'Quer dizer Mecanismo Especial de Devolução. É o pedido que você faz ao seu banco para tentar receber de volta o dinheiro de um Pix feito num golpe. Quanto antes você pedir, maior a chance.'
+  },
+  {
+    // Fonte: Banco Central, página do Registrato (conferida em 30/11/2026)
+    id: 'registrato',
+    termo: 'Registrato',
+    explicacao:
+      'Sistema do Banco Central que mostra os empréstimos e as contas que existem no seu nome. Você entra com a sua conta do governo (gov.br) e pode autorizar uma pessoa de confiança a ver com você.'
+  },
+  {
+    id: 'procon',
+    termo: 'Procon',
+    explicacao:
+      'Órgão de defesa do consumidor. Ajuda quando uma empresa ou um banco não resolve o seu problema.'
+  },
+  {
+    // Fonte: Cartilha de Apoio à Pessoa Idosa (MDHC, 2024)
+    id: 'defensoria-publica',
+    termo: 'Defensoria Pública',
+    explicacao:
+      'Órgão que dá orientação e ajuda de advogado de graça para quem precisa.'
   }
 ]
 
