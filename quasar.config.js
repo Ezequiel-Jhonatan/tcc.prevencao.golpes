@@ -43,10 +43,13 @@ export default defineConfig((/* ctx */) => {
 
       // O projeto usa a Options API do Vue (ver CLAUDE.md). O Quasar a
       // desliga por padrão; sem isto, data/computed/methods são ignorados.
-      vueOptionsAPI: true
+      vueOptionsAPI: true,
       // vueRouterBase,
 
-      // publicPath: '/',
+      // Caminhos relativos: o site funciona em qualquer subpasta, como no
+      // GitHub Pages (usuario.github.io/tcc.prevencao.golpes/). Exige o modo
+      // de rota 'hash'.
+      publicPath: './'
       // define: {},
       // defineEnv: {}
       // ignorePublicFolder: true,
